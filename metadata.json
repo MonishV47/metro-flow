@@ -1,0 +1,6 @@
+{
+  "name": "MetroFlow — Case 65 Smart Card & Task Dashboard",
+  "description": "Full-stack React, Node.js, and MongoDB task management dashboard and 60-station metro fare calculator workspace for Case 65: Public Transport Smart Card.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
